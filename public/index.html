@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TatkalRail</title>
+  <meta name="description" content="A practice railway booking portal that never sells a seat twice.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-action="skip">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <span>Practice site: no real tickets or payments</span>
+      <time id="clock"></time>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#/"><img src="icon.svg" alt="" width="36" height="36">TatkalRail</a>
+      <button id="menu-button" class="button ghost" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main"></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer">
+    <div class="wrap">
+      TatkalRail is a student project with sample trains, times and fares.
+      It is not connected to IRCTC or Indian Railways.
+    </div>
+  </footer>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <form method="dialog">
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-text"></p>
+      <div class="actions">
+        <button class="button" value="no" autofocus>Go back</button>
+        <button id="dialog-yes" class="button danger" value="yes"></button>
+      </div>
+    </form>
+  </dialog>
+  <noscript>TatkalRail needs JavaScript to run.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
